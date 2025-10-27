@@ -21,5 +21,13 @@
     "webpack": "^5.101.3",
     "webpack-cli": "^6.0.1",
     "webpack-dev-server": "^5.2.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mikeOttenhoff/dropdown_element.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mikeOttenhoff/dropdown_element/issues"
+  },
+  "homepage": "https://github.com/mikeOttenhoff/dropdown_element#readme"
 }
