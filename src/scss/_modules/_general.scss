@@ -1,6 +1,6 @@
 @use "variables.scss" as *;
 
-$hamburger-size: 600px;
+$hamburger-size: 300px;
 $hamburger-ratio: 0.75;
 $hamburger-color: red;
 $hamburger-duration: 0.4s;
@@ -14,23 +14,30 @@ body {
 .hamburger {
   width: 100%;
   height: 100%;
-  display: block;
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  text-align: center;
+  // overflow: visible;
   &_container {
     position: fixed;
     top: 2rem;
     right: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: $hamburger-size;
     height: calc($hamburger-size * $hamburger-ratio);
     cursor: pointer;
-    overflow: visible;
+
     &.active .line1 {
-      transform: translateY($hamburger-gap) rotate(45deg);
+      transform: translateY(2em) rotate(45deg);
     }
     &.active .line2 {
       opacity: 0;
     }
     &.active .line3 {
-      transform: translateY(-$hamburger-gap) rotate(-45deg);
+      transform: translateY(-50%) rotate(-45deg);
     }
   }
 }

@@ -9,6 +9,7 @@ export const ui_elements = function () {
   const svg = document.createElementNS(svgNS, "svg");
   svg.setAttribute("viewBox", "0 0 100 100");
   svg.setAttribute("xmlns", svgNS);
+  svg.setAttribute("preserveAspectRatio", "xMidYMin");
   svg.classList.add("hamburger");
 
   const lineHeight = 15;
@@ -25,6 +26,7 @@ export const ui_elements = function () {
     rect.setAttribute("ry", "5");
     rect.setAttribute("y", y);
     rect.setAttribute("class", `st0 line${i + 1}`);
+
     svg.appendChild(rect);
   });
 
