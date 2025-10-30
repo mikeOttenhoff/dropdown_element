@@ -88,14 +88,6 @@ body {
   position: relative;
 }
 
-.hamburger {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  justify-content: center;
-  margin: auto;
-  text-align: center;
-}
 .hamburger_container {
   position: fixed;
   top: 2rem;
@@ -103,23 +95,45 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 300px;
-  height: 225px;
+  width: 100px;
+  height: 100px;
   cursor: pointer;
 }
+.hamburger_container .hamburger {
+  width: 100%;
+  height: 100%;
+}
+.hamburger_container .st0 {
+  fill: red;
+  transition: all 0.4s ease;
+  transform-origin: 50% 50%;
+  transform-box: fill-box;
+}
 .hamburger_container.active .line1 {
-  transform: translateY(2em) rotate(45deg);
+  transform: translateY(20px) rotate(45deg);
 }
 .hamburger_container.active .line2 {
   opacity: 0;
 }
 .hamburger_container.active .line3 {
-  transform: translateY(-50%) rotate(-45deg);
+  transform: translateY(-20px) rotate(-45deg);
+}
+.hamburger_container.active .menu_container {
+  opacity: 100;
 }
 
-.st0 {
-  fill: red;
+.menu_container {
+  position: fixed;
+  top: 50px;
+  right: calc(100px + 1em);
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  transform: scale(1);
   transition: all 0.4s ease;
-  transform-origin: center;
-  transform-box: fill-box;
+  opacity: 0;
+}
+.menu_container a:hover {
+  transform: scale(1.1);
+  font-weight: 900;
 }
