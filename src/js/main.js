@@ -6,14 +6,8 @@ ui_elements();
 const burger = document.querySelector(".hamburger");
 const menu = document.querySelector(".menu_container");
 const hamburger_container = document.querySelector(".hamburger_container");
-hamburger_container.addEventListener("mouseover", () => {
-  burger.classList.add("active");
-  menu.classList.add("active");
-  hamburger_container.classList.add("active");
-});
-
-hamburger_container.addEventListener("mouseout", () => {
-  burger.classList.remove("active");
-  menu.classList.remove("active");
-  hamburger_container.classList.remove("active");
+hamburger_container.addEventListener("click", () => {
+  burger.classList.toggle("active");
+  menu.classList.toggle("active");
+  hamburger_container.classList.toggle("active");
 });
