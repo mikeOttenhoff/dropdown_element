@@ -45,6 +45,7 @@ body {
     }
     .menu_container {
       opacity: 100;
+      transform: translate(0, 0);
       pointer-events: auto;
     }
   }
@@ -57,7 +58,7 @@ body {
   align-items: right;
   justify-content: start;
   text-align: right;
-  transform: scale(1);
+  transform: translate(1rem, 0) scale(1);
   transition: all $hamburger-duration ease;
   opacity: 0;
   font-size: max(calc($hamburger-size/6), 2rem);
@@ -70,6 +71,7 @@ body {
     &:hover {
       transform: scale(1.1);
       font-weight: 900;
+      color: $hamburger-color;
     }
   }
 }

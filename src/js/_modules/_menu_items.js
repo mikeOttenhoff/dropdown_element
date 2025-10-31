@@ -11,4 +11,12 @@ export const menu_items = {
     title: "About me",
     link: "#aboutMe",
   },
+  opt4: {
+    title: "Dorien",
+    link: "#dorien",
+  },
+  opt5: {
+    title: "Mike",
+    link: "#mike",
+  },
 };
